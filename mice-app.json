@@ -1,0 +1,12 @@
+{
+  "id": "lab-test",
+  "kind": "app",
+  "entry": "index.html",
+  "name": "Lab Test",
+  "blurb": "ทดสอบบอร์ด หุ่นยนต์ ทีวี และเครือข่ายในห้องแล็บ",
+  "icon": "🧪",
+  "image": "/img/apps/default.svg",
+  "order": 92,
+  "help": "lab-test",
+  "tech": true
+}
